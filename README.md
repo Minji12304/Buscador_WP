@@ -1,4 +1,4 @@
-BUSCADOR DE SERVICIOS POR PABELLÓN — v1.1.0
+BUSCADOR DE SERVICIOS POR PABELLÓN — v1.1.1
 ============================================
 
 QUÉ HACE
